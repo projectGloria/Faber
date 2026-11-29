@@ -42,3 +42,7 @@ lto = true
 opt-level = "s"
 panic = "abort"
 strip = true
+
+[[bin]]
+name = "Faber"
+path = "src/main.rs"
