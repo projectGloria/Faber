@@ -1,6 +1,6 @@
 id = "Faber"
 name = "Faber"
-version = "0.3.1"
+version = "0.3.2"
 main_exe = "Faber.exe"
 icon = "src-tauri/icons/icon.ico"
 accent = "#f59e0b"
